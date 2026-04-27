@@ -1,0 +1,17 @@
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    list-style: none;
+    padding: 0;
+}
+
+.gallery-item {
+    width: calc((100% - 32px) / 3);
+}
+
+.gallery-image {
+    width: 100%;
+    display: block;
+    cursor: pointer;
+}
