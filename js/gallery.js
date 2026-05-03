@@ -1,33 +1,66 @@
 const images = [
   {
-    preview: './images/2bab8cd41bcc5a2255da522ea2a79402020a7d5d.jpg',
-    original: './images/2bab8cd41bcc5a2255da522ea2a79402020a7d5d.jpg',
-    description: 'Image 1',
+    preview:
+      'https://cdn.pixabay.com/photo/2019/05/14/16/43/rchids-4202820__480.jpg',
+    original:
+      'https://cdn.pixabay.com/photo/2019/05/14/16/43/rchids-4202820_1280.jpg',
+    description: 'Hokkaido Flower',
   },
   {
-    preview: './images/390fd68d955549ff429e815e5e2bade820721376.jpg',
-    original: './images/390fd68d955549ff429e815e5e2bade820721376.jpg',
-    description: 'Image 2',
+    preview:
+      'https://cdn.pixabay.com/photo/2019/05/14/22/05/container-4203677__340.jpg',
+    original:
+      'https://cdn.pixabay.com/photo/2019/05/14/22/05/container-4203677_1280.jpg',
+    description: 'Container Haulage Freight',
   },
   {
-    preview: './images/48be88f71998c160dc2be34a63b3f2183392ff8b.jpg',
-    original: './images/48be88f71998c160dc2be34a63b3f2183392ff8b.jpg',
-    description: 'Image 3',
+    preview:
+      'https://cdn.pixabay.com/photo/2019/05/16/09/47/beach-4206785__340.jpg',
+    original:
+      'https://cdn.pixabay.com/photo/2019/05/16/09/47/beach-4206785_1280.jpg',
+    description: 'Aerial Beach View',
   },
   {
-    preview: './images/5dde46220907ed8fd691000bbe73fee51101d8ee.jpg',
-    original: './images/5dde46220907ed8fd691000bbe73fee51101d8ee.jpg',
-    description: 'Image 4',
+    preview:
+      'https://cdn.pixabay.com/photo/2016/11/18/16/19/flowers-1835619__340.jpg',
+    original:
+      'https://cdn.pixabay.com/photo/2016/11/18/16/19/flowers-1835619_1280.jpg',
+    description: 'Flower Blooms',
   },
   {
-    preview: './images/7391477de6356a31941e3cc31c991e67894bb945.jpg',
-    original: './images/7391477de6356a31941e3cc31c991e67894bb945.jpg',
-    description: 'Image 5',
+    preview:
+      'https://cdn.pixabay.com/photo/2018/09/13/10/36/mountains-3674334__340.jpg',
+    original:
+      'https://cdn.pixabay.com/photo/2018/09/13/10/36/mountains-3674334_1280.jpg',
+    description: 'Alpine Mountains',
   },
   {
-    preview: './images/c9a704d1391760494c3ad88cab833c525eb33d6c.jpg',
-    original: './images/c9a704d1391760494c3ad88cab833c525eb33d6c.jpg',
-    description: 'Image 6',
+    preview:
+      'https://cdn.pixabay.com/photo/2019/05/16/23/04/landscape-4208571__340.jpg',
+    original:
+      'https://cdn.pixabay.com/photo/2019/05/16/23/04/landscape-4208571_1280.jpg',
+    description: 'Mountain Lake Sailing',
+  },
+  {
+    preview:
+      'https://cdn.pixabay.com/photo/2019/05/17/09/27/the-alps-4209272__340.jpg',
+    original:
+      'https://cdn.pixabay.com/photo/2019/05/17/09/27/the-alps-4209272_1280.jpg',
+    description: 'Alpine Spring Meadows',
+  },
+  {
+    preview:
+      'https://cdn.pixabay.com/photo/2019/05/16/21/10/landscape-4208255__340.jpg',
+    original:
+      'https://cdn.pixabay.com/photo/2019/05/16/21/10/landscape-4208255_1280.jpg',
+    description: 'Nature Landscape',
+  },
+  {
+    preview:
+      'https://cdn.pixabay.com/photo/2019/05/17/04/35/lighthouse-4208843__340.jpg',
+    original:
+      'https://cdn.pixabay.com/photo/2019/05/17/04/35/lighthouse-4208843_1280.jpg',
+    description: 'Lighthouse Coast Sea',
   },
 ];
 
